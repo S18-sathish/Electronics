@@ -1,0 +1,12 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --black: #050709; --deep: #080c12; --panel: #0d1420; --panel2: #111c2e;
+  --border: #1a2d4a; --border2: #1f3555; --cyan: #00e5ff; --cyan2: #00b8d9;
+  --orange: #ff6b00; --orange2: #ff8c33; --white: #e8f0fe; --muted: #7a9ab5; --text: #c8daf0;
+  --glow-cyan: 0 0 20px rgba(0,229,255,0.4); --glow-orange: 0 0 20px rgba(255,107,0,0.4);
+}
+html { scroll-behavior: smooth; }
+body { background: var(--black); color: var(--text); font-family: 'Rajdhani',sans-serif; font-size: 17px; line-height: 1.75; overflow-x: hidden; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--deep); }
+::-webkit-scrollbar-thumb { background: var(--cyan2); border-radius: 4px; }

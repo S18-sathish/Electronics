@@ -1,0 +1,22 @@
+.testimonials { padding: 100px 32px; }
+.testimonials__inner { max-width: 1400px; margin: 0 auto; }
+.testimonials__featured { display: grid; grid-template-columns: 1fr 360px; gap: 24px; align-items: start; }
+.testimonial-main { background: var(--panel); border: 1px solid var(--border2); border-radius: 4px; padding: 40px; position: relative; overflow: hidden; }
+.testimonial-main::before { content: '"'; position: absolute; top: -20px; left: 24px; font-size: 140px; color: var(--cyan); opacity: 0.06; font-family: 'Orbitron',monospace; line-height: 1; pointer-events: none; }
+.testimonial-main__stars { color: #ffc107; font-size: 20px; letter-spacing: 2px; margin-bottom: 20px; }
+.testimonial-main__text { font-size: 19px; color: var(--white); line-height: 1.7; margin-bottom: 32px; font-weight: 500; }
+.testimonial-main__author { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.testimonial-main__avatar { width: 48px; height: 48px; background: linear-gradient(135deg, var(--cyan), var(--cyan2)); color: var(--black); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Orbitron',monospace; font-size: 12px; font-weight: 900; flex-shrink: 0; }
+.testimonial-main__name { font-weight: 700; color: var(--white); font-size: 16px; }
+.testimonial-main__role { font-size: 13px; color: var(--muted); }
+.testimonial-main__device { margin-left: auto; font-family: 'Share Tech Mono',monospace; font-size: 12px; color: var(--orange); letter-spacing: 1px; background: rgba(255,107,0,0.08); border: 1px solid rgba(255,107,0,0.2); padding: 6px 12px; border-radius: 2px; }
+.testimonials__list { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.testimonial-thumb { background: var(--panel); border: none; padding: 14px 16px; cursor: pointer; display: flex; align-items: center; gap: 12px; text-align: left; transition: background 0.2s; width: 100%; }
+.testimonial-thumb:hover, .testimonial-thumb--active { background: var(--panel2); }
+.testimonial-thumb--active { border-left: 2px solid var(--cyan); }
+.testimonial-thumb__avatar { width: 36px; height: 36px; background: var(--panel2); border: 1px solid var(--border2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; color: var(--cyan); font-family: 'Orbitron',monospace; flex-shrink: 0; }
+.testimonial-thumb__name { font-size: 13px; font-weight: 700; color: var(--white); }
+.testimonial-thumb__device { font-size: 11px; color: var(--muted); font-family: 'Share Tech Mono',monospace; }
+.testimonial-thumb__stars { margin-left: auto; color: #ffc107; font-size: 11px; flex-shrink: 0; }
+@media (max-width: 900px) { .testimonials__featured { grid-template-columns: 1fr; } .testimonials__list { display: grid; grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .testimonials__list { grid-template-columns: 1fr; } .testimonial-main { padding: 24px; } }

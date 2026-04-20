@@ -1,0 +1,36 @@
+.booking {
+     padding: 100px 32px;
+      background: linear-gradient(180deg, transparent, rgba(255,107,0,0.03), 
+      transparent); }
+.booking__inner { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1.3fr; gap: 70px; align-items: start; }
+.booking__left { position: sticky; top: 100px; }
+.booking__perks { display: flex; flex-direction: column; gap: 16px; }
+.booking__perk { display: flex; align-items: flex-start; gap: 14px; padding: 14px; background: var(--panel); border: 1px solid var(--border); border-radius: 4px; transition: border-color 0.2s; }
+.booking__perk:hover { border-color: var(--border2); }
+.booking__perk-icon { font-size: 22px; flex-shrink: 0; }
+.booking__perk-title { font-weight: 700; color: var(--white); font-size: 14px; margin-bottom: 2px; }
+.booking__perk-sub { font-size: 12px; color: var(--muted); }
+.booking__form { background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: 36px; display: flex; flex-direction: column; gap: 20px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-label { font-family: 'Share Tech Mono',monospace; font-size: 11px; color: var(--cyan); letter-spacing: 2px; }
+.form-input {
+  background: var(--deep); border: 1px solid var(--border); color: var(--white);
+  padding: 11px 14px; border-radius: 3px; font-family: 'Rajdhani',sans-serif;
+  font-size: 15px; outline: none; transition: border-color 0.2s, box-shadow 0.2s; width: 100%;
+}
+.form-input:focus { border-color: var(--cyan); box-shadow: 0 0 0 3px rgba(0,229,255,0.08); }
+.form-input option { background: var(--deep); }
+.form-textarea { resize: vertical; min-height: 80px; }
+.form-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.form-chip { background: var(--deep); border: 1px solid var(--border); color: var(--muted); padding: 6px 12px; border-radius: 2px; font-family: 'Rajdhani',sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; transition: all 0.2s; letter-spacing: 0.5px; }
+.form-chip:hover { border-color: var(--border2); color: var(--text); }
+.form-chip--active { border-color: var(--cyan); color: var(--cyan); background: rgba(0,229,255,0.06); }
+.booking__submit { width: 100%; justify-content: center; font-size: 16px; padding: 16px; }
+.booking__submit:disabled { opacity: 0.7; cursor: not-allowed; }
+.booking__success { text-align: center; padding: 60px 24px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.booking__success-icon { font-size: 64px; }
+.booking__success-title { font-family: 'Orbitron',monospace; font-size: 28px; color: var(--white); }
+.booking__success-id { font-family: 'Share Tech Mono',monospace; font-size: 14px; color: var(--cyan); background: rgba(0,229,255,0.06); border: 1px solid var(--border2); padding: 10px 24px; border-radius: 2px; letter-spacing: 2px; }
+@media (max-width: 900px) { .booking__inner { grid-template-columns: 1fr; } .booking__left { position: static; } }
+@media (max-width: 500px) { .form-row { grid-template-columns: 1fr; } .booking__form { padding: 20px; } }
